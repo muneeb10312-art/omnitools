@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OmniTool | Pro Utility Hub</title>
+    <meta name="description" content="Premium web tools for background removal, PDF editing, and file conversion.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div id="app">
+        <header>
+            <nav class="glass">
+                <div class="logo">Omni<span>Tool</span></div>
+                <ul class="nav-links">
+                    <li><a href="#bg-remover">BG Remover</a></li>
+                    <li><a href="#img-compress">Compressor</a></li>
+                    <li><a href="#image-filters">Image Filters</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero">
+                <div class="hero-content">
+                    <h1>The Ultimate <span>Utility</span> Suite</h1>
+                    <p>Experience lightning-fast background removal, seamless PDF management, and multi-format
+                        conversions - all in one premium hub.</p>
+                    <div class="hero-actions">
+                        <a href="#tools" class="btn primary">Explore Tools</a>
+                        <a href="#about" class="btn secondary">How it Works</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="stats-section glass">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="50">50+</span>
+                    <p>Free Tools</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="1000">1M+</span>
+                    <p>Files Processed</p>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="99">99.9%</span>
+                    <p>Service Uptime</p>
+                </div>
+            </section>
+
+            <section id="tools" class="tool-grid">
+                <!-- Tool Cards will be injected here or hardcoded for better SEO/Initial Load -->
+                <div class="tool-card glass" id="bg-remover">
+                    <div class="tool-icon">🖼️</div>
+                    <h3>BG Remover</h3>
+                    <p>Remove backgrounds from any image in seconds using advanced AI.</p>
+                    <button class="btn accent">Open Tool</button>
+                </div>
+
+
+
+                <div class="tool-card glass" id="qr-gen">
+                    <div class="tool-icon">📱</div>
+                    <h3>QR Generator</h3>
+                    <p>Create custom QR codes for URLs, text, and social media.</p>
+                    <button class="btn accent">Generate QR</button>
+                </div>
+
+                <div class="tool-card glass" id="img-compress">
+                    <div class="tool-icon">📉</div>
+                    <h3>Compressor</h3>
+                    <p>Reduce image file size up to 90% without losing quality.</p>
+                    <button class="btn accent">Compress Now</button>
+                </div>
+
+                <div class="tool-card glass" id="pass-gen">
+                    <div class="tool-icon">🔐</div>
+                    <h3>Password Gen</h3>
+                    <p>Quickly generate ultra-secure, random passwords.</p>
+                    <button class="btn accent">Generate Pass</button>
+                </div>
+
+                <div class="tool-card glass" id="unit-converter">
+                    <div class="tool-icon">⚖️</div>
+                    <h3>Unit Converter</h3>
+                    <p>Convert length, weight, and temperature units instantly.</p>
+                    <button class="btn accent">Open Converter</button>
+                </div>
+
+                <div class="tool-card glass" id="json-formatter">
+                    <div class="tool-icon">JSON</div>
+                    <h3>JSON Formatter</h3>
+                    <p>Beautify, minify, and validate your JSON data.</p>
+                    <button class="btn accent">Open Formatter</button>
+                </div>
+
+                <div class="tool-card glass" id="tts-tool">
+                    <div class="tool-icon">🗣️</div>
+                    <h3>Text to Speech</h3>
+                    <p>Turn your text into natural-sounding speech.</p>
+                    <button class="btn accent">Start Speaking</button>
+                </div>
+
+                <!-- New Tools Start -->
+                <div class="tool-card glass" id="code-highlighter">
+                    <div class="tool-icon">💻</div>
+                    <h3>Code Highlighter</h3>
+                    <p>Beautify and highlight your code snippets instantly.</p>
+                    <button class="btn accent">Highlight Code</button>
+                </div>
+
+                <div class="tool-card glass" id="color-picker">
+                    <div class="tool-icon">🎨</div>
+                    <h3>Color Picker</h3>
+                    <p>Choose, convert, and save your favorite colors.</p>
+                    <button class="btn accent">Open Picker</button>
+                </div>
+
+                <div class="tool-card glass" id="lorem-ipsum">
+                    <div class="tool-icon">📝</div>
+                    <h3>Lorem Ipsum</h3>
+                    <p>Generate placeholder text for your designs.</p>
+                    <button class="btn accent">Generate Text</button>
+                </div>
+
+                <div class="tool-card glass" id="markdown-preview">
+                    <div class="tool-icon">👁️</div>
+                    <h3>MD Preview</h3>
+                    <p>Live preview for your Markdown documents.</p>
+                    <button class="btn accent">Open Preview</button>
+                </div>
+
+                <div class="tool-card glass" id="base64-converter">
+                    <div class="tool-icon">🔗</div>
+                    <h3>Base64 Tool</h3>
+                    <p>Encode or decode text to Base64 format.</p>
+                    <button class="btn accent">Convert Base64</button>
+                </div>
+
+                <div class="tool-card glass" id="url-encoder">
+                    <div class="tool-icon">🌐</div>
+                    <h3>URL Encoder</h3>
+                    <p>Safe encoding and decoding for web URLs.</p>
+                    <button class="btn accent">Process URL</button>
+                </div>
+
+                <div class="tool-card glass" id="word-counter">
+                    <div class="tool-icon">🔢</div>
+                    <h3>Word Counter</h3>
+                    <p>Detailed stats for your text content.</p>
+                    <button class="btn accent">Count Words</button>
+                </div>
+
+                <div class="tool-card glass" id="case-converter">
+                    <div class="tool-icon">Aa</div>
+                    <h3>Case Converter</h3>
+                    <p>Change text case with one click.</p>
+                    <button class="btn accent">Convert Case</button>
+                </div>
+
+                <div class="tool-card glass" id="image-filters">
+                    <div class="tool-icon">🎭</div>
+                    <h3>Image Filters</h3>
+                    <p>Apply artistic filters to your photos.</p>
+                    <button class="btn accent">Apply Filters</button>
+                </div>
+
+                <div class="tool-card glass" id="stopwatch">
+                    <div class="tool-icon">⏱️</div>
+                    <h3>Stopwatch</h3>
+                    <p>Precision timer for all your needs.</p>
+                    <button class="btn accent">Open Timer</button>
+                </div>
+
+                <div class="tool-card glass" id="bmi-calculator">
+                    <div class="tool-icon">⚖️</div>
+                    <h3>BMI Calc</h3>
+                    <p>Quickly calculate your Body Mass Index.</p>
+                    <button class="btn accent">Check BMI</button>
+                </div>
+
+                <div class="tool-card glass" id="text-diff">
+                    <div class="tool-icon">🌓</div>
+                    <h3>Text Diff</h3>
+                    <p>Compare two texts and see the differences.</p>
+                    <button class="btn accent">Compare Tools</button>
+                </div>
+            </section>
+
+            <section id="features" class="features-section">
+                <div class="section-title">
+                    <h2>Why Choose <span>OmniTool</span>?</h2>
+                    <p>Powerful features designed for professionals and beginners alike.</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <div class="feature-icon">⚡</div>
+                        <h4>Lightning Fast</h4>
+                        <p>Optimized algorithms ensure your tasks take seconds, not minutes.</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">🛡️</div>
+                        <h4>100% Secure</h4>
+                        <p>Your files are processed locally or deleted immediately after use.</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">🎨</div>
+                        <h4>Pro UI</h4>
+                        <p>A beautiful, clean interface that's easy to use on any device.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="testimonials glass">
+                <div class="testimonial-content">
+                    <p>"The best utility suite I've ever used. So fast and beautifully designed!"</p>
+                    <span>- Happy User from PAK COMPUTER</span>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Contact for Website Development</h3>
+                    <p>To get a beautiful premium website like this developed, feel free to contact us!</p>
+                </div>
+                <div class="footer-contact glass">
+                    <p><strong>Developer:</strong> Muzammal Rasheed</p>
+                    <p><strong>Shop:</strong> Pak Computer</p>
+                    <p><strong>Location:</strong> 90 Morr, Tehsil Chichawatni</p>
+                    <p><strong>Phone / WhatsApp:</strong> 0308-1490103</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 OmniTool. Handcrafted for PAK COMPUTER.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Modals -->
+    <div id="modal-container" class="modal-overlay hidden">
+        <div class="modal-content glass">
+            <button class="close-modal">&times;</button>
+            <div id="modal-body">
+                <!-- Tool content injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Toast Notifications -->
+    <div id="toast-container"></div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
